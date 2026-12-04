@@ -69,7 +69,6 @@ streamlit run app.py
 ```bash
 python aat_pipeline.py data/water_potability.csv ph assets/logo.png
 ```
-Creates `AAT_SML_Report.docx` and a `figs/` folder. LibreOffice is optional and only fills in the table-of-contents page numbers.
 
 ## Using `pipeline.py`
 ```python
@@ -96,4 +95,4 @@ final_model, best_cv = P.select_final(ev)
 The dataset is a single snapshot with unknown sampling design and no time or location information. Re-validate on local data before any real use.
 
 ## Deploy
-Push to GitHub, then at [share.streamlit.io](https://share.streamlit.io) choose the repo, branch `main` and main file `app.py`.
+https://water-potability-dataset-analysis-richie.streamlit.app/
