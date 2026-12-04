@@ -1,4 +1,4 @@
-# Statistical vs Machine Learning Models for Water Quality Prediction
+# Water Quality Prediction
 
 Statistical Modeling (24AM5PCSML) AAT, Dept. of Machine Learning, B.M.S College of Engineering.
 
